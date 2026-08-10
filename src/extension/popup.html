@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Triangle Accessibility Suite</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon32.png" alt="">
+    <h1>Triangle Accessibility Suite</h1>
+  </header>
+
+  <div id="score-display">
+    <div class="score-circle">
+      <span id="score-value">--</span>
+      <small>/100</small>
+    </div>
+    <p id="score-label">Scan this page to get started</p>
+  </div>
+
+  <div class="actions">
+    <button id="btn-scan" class="btn-primary">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+      </svg>
+      Scan Page
+    </button>
+    <button id="btn-fix" class="btn-secondary">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+        <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+      </svg>
+      Auto Fix
+    </button>
+    <button id="btn-highlight" class="btn-secondary">
+      Show Issues
+    </button>
+    <button id="btn-landmarks" class="btn-secondary">
+      Show Landmarks
+    </button>
+  </div>
+
+  <div id="issues-list"></div>
+
+  <footer>
+    <a href="https://triangleaccessibility.com/suite" target="_blank">
+      Open Dashboard →
+    </a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
